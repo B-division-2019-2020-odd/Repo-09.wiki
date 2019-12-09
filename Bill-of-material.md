@@ -14,4 +14,4 @@ product dispense and storage
 |9|nuts and bolts|iron|25mm|20|-|
 |10|storage|foam sheet|10 10 15 cm|4|cutting, joining, blend|
 
-
+![IMG-20191209-WA0002](https://user-images.githubusercontent.com/54528725/70416758-c6698c80-1a85-11ea-9387-61599acccc97.jpg)
